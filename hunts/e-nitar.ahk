@@ -19,11 +19,10 @@ global rotation := [
 ]
 
 global sleep_times := Map(
-    2, 200,
-    3, 800,
-    4, 200,
-    5, 1400,
-    6, 1400
+    1, 300,
+    3, 300,
+    5, 1100,
+    6, 1100
 )
 
 macro() {
@@ -31,14 +30,11 @@ macro() {
 
     loop 6 {
         rotation[poke].Call()
-        local sleepTime := 700
 
         if (sleep_times.Has(poke)) {
-            sleepTime := sleep_times[poke]
-        }
-        proximoPoke(sleepTime)
-        if (poke = 1) {
-            move(5)
+            proximoPoke(sleep_times[poke])
+        } else {
+            proximoPoke()
         }
     }
 }

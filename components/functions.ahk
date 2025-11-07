@@ -48,7 +48,7 @@ teleport() {
     sleep(300)
 }
 
-proximoPoke(sleepTime := 700) {
+proximoPoke(sleepTime := 50) {
     global
     sleep(sleepTime)
     if (poke < 6) {
@@ -62,7 +62,7 @@ proximoPoke(sleepTime := 700) {
     sleep(50)
 }
 
-move(keyNum, sleepTime := 350) {
+move(keyNum, sleepTime := 450) {
     send('{f' keyNum '}')
     sleep(sleepTime)
 }
